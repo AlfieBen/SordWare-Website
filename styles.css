@@ -94,7 +94,3 @@ a[href^="mailto:"]:hover {
         margin-bottom: 5px;
     }
 }
-
-body {
-    overflow-x: hidden;
-}

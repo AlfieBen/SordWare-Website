@@ -48,8 +48,14 @@ p {
     line-height: 1.5;
 }
 
-a {
+a:link,
+a:visited,
+a:hover,
+a:active {
     color: #d63ff5;
+}
+
+a {
     text-decoration: none;
 }
 

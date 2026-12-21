@@ -48,6 +48,15 @@ p {
     line-height: 1.5;
 }
 
+main a {
+    color: #d63ff5;
+    text-decoration: none;
+}
+
+main a:hover {
+    text-decoration: underline;
+}
+
 @media (min-width: 1350px) {
     h1 {
         font-size: 64px;

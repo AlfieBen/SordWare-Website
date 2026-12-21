@@ -48,12 +48,12 @@ p {
     line-height: 1.5;
 }
 
-main a {
+a {
     color: #d63ff5;
     text-decoration: none;
 }
 
-main a:hover {
+a:hover {
     text-decoration: underline;
 }
 
